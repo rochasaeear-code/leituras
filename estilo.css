@@ -22,10 +22,10 @@ a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
 /* Faixa do topo */
 .faixa { background: var(--faixa); color: var(--faixa-tinta); }
 .faixa .miolo { padding-top: 1.5rem; padding-bottom: 3rem; }
-.marca { font: 600 1.05rem/1 "Fraunces", Georgia, serif; text-decoration: none; opacity: .75; }
+.marca { font: 600 1.05rem/1 "Inter", system-ui, sans-serif; text-decoration: none; opacity: .75; }
 .marca:hover { opacity: 1; }
 h1 {
-  font: 500 clamp(2.4rem, 7vw, 3.4rem)/1.05 "Fraunces", Georgia, serif;
+  font: 500 clamp(2.4rem, 7vw, 3.4rem)/1.05 "Inter", system-ui, sans-serif;
   margin: 2.5rem 0 .75rem;
 }
 .intro { margin: 0; max-width: 34rem; opacity: .8; }
@@ -40,7 +40,7 @@ h1 {
   display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.5rem;
   padding: 1.75rem 0; text-decoration: none;
 }
-.anos .ano { font: 500 clamp(2.6rem, 9vw, 4rem)/1 "Fraunces", Georgia, serif; transition: color .2s; }
+.anos .ano { font: 500 clamp(2.6rem, 9vw, 4rem)/1 "Inter", system-ui, sans-serif; transition: color .2s; }
 .anos a:hover .ano { color: var(--destaque); }
 .anos .lado { display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
 .anos .qtd { color: var(--suave); font-size: .95rem; }
@@ -61,7 +61,7 @@ h1 {
   width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; border-radius: 2px;
   background: var(--linha); box-shadow: 0 1px 2px rgba(0,0,0,.15), 0 10px 24px -10px rgba(0,0,0,.45);
 }
-.livro h2 { font: 600 1.75rem/1.15 "Fraunces", Georgia, serif; margin: 0; }
+.livro h2 { font: 600 1.75rem/1.15 "Inter", system-ui, sans-serif; margin: 0; }
 .autor { color: var(--suave); font-style: italic; margin: .3rem 0 1rem; }
 .resenha p { margin: 0 0 .9rem; }
 .resenha p:last-child { margin-bottom: 0; }
@@ -75,3 +75,21 @@ h1 {
   .pilha img { width: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Estilo minimalista */
+:root {
+  --papel: light-dark(#ffffff, #0e0e10); --tinta: light-dark(#18181b, #ededf0);
+  --suave: light-dark(#71717a, #9a9aa3); --linha: light-dark(#ececef, #222226);
+  --faixa: var(--papel); --faixa-tinta: var(--tinta); --destaque: light-dark(#0a7c6b, #4fd1b8);
+}
+body { font-family: "Inter", system-ui, sans-serif; font-size: 16px; line-height: 1.65; }
+h1, .anos .ano,
+.livro h2, .marca { font-family: "Inter", system-ui, sans-serif; letter-spacing: -.02em; }
+.miolo { max-width: 40rem; }
+h1 { font-weight: 600; font-size: clamp(2rem, 6vw, 2.6rem); }
+.anos .ano { font-weight: 300; font-size: clamp(2rem, 7vw, 2.8rem); }
+.livro { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.5rem; padding: 2rem 0; }
+.livro h2 { font-weight: 600; font-size: 1.2rem; }
+.autor { font-style: normal; margin: .1rem 0 .75rem; }
+@media (max-width: 36rem) { .livro { grid-template-columns: 5.5rem minmax(0, 1fr); } .capa { width: 100%; } }
+
