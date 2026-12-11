@@ -1,30 +1,5 @@
 {
   "titulo": "Leituras de 2025",
-  "introducao": "Outro ano de exemplo, só para a página inicial ter mais de um ano na lista.",
-  "livros": [
-    {
-      "titulo": "Grande sertão: veredas",
-      "autor": "João Guimarães Rosa",
-      "capa": "capas/grande-sertao.svg",
-      "resenha": [
-        "Texto de exemplo. Aqui entra a sua resenha deste livro."
-      ]
-    },
-    {
-      "titulo": "Cem anos de solidão",
-      "autor": "Gabriel García Márquez",
-      "capa": "capas/cem-anos.svg",
-      "resenha": [
-        "Texto de exemplo. Aqui entra a sua resenha deste livro."
-      ]
-    },
-    {
-      "titulo": "Ensaio sobre a cegueira",
-      "autor": "José Saramago",
-      "capa": "capas/ensaio-cegueira.svg",
-      "resenha": [
-        "Texto de exemplo. Aqui entra a sua resenha deste livro."
-      ]
-    }
-  ]
+  "introducao": "",
+  "livros": []
 }
