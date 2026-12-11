@@ -29,7 +29,7 @@ async function paginaInicial() {
   const indice = await carregar("anos/index.json");
   const anos = [...indice.anos].sort((a, b) => b - a);
   const dados = await Promise.all(anos.map(a => carregar(`anos/${a}.json`).catch(() => null)));
-  topo.innerHTML = `${marca}
+  topo.innerHTML = `
     <h1>${esc(indice.titulo || "Leituras do ano")}</h1>
     <p class="intro">${esc(indice.descricao || "")}</p>`;
   conteudo.innerHTML = `
