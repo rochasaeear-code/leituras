@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light dark;
+  --papel: light-dark(#fbfaf7, #12142a);
+  --tinta: light-dark(#1b1e36, #ecebf4);
+  --suave: light-dark(#5e6078, #a3a5bf);
+  --linha: light-dark(#e3e2ea, #2a2d4a);
+  --faixa: light-dark(#1b1f3b, #0b0d1e);
+  --faixa-tinta: #f3f1ea;
+  --destaque: light-dark(#2f3dbd, #8f9bff);
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0; background: var(--papel); color: var(--tinta);
+  font: 17px/1.7 "Source Serif 4", Georgia, serif; overflow-x: clip;
+}
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+.miolo { max-width: 50rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Faixa do topo */
+.faixa { background: var(--faixa); color: var(--faixa-tinta); }
+.faixa .miolo { padding-top: 1.5rem; padding-bottom: 3rem; }
+.marca { font: 600 1.05rem/1 "Fraunces", Georgia, serif; text-decoration: none; opacity: .75; }
+.marca:hover { opacity: 1; }
+h1 {
+  font: 500 clamp(2.4rem, 7vw, 3.4rem)/1.05 "Fraunces", Georgia, serif;
+  margin: 2.5rem 0 .75rem;
+}
+.intro { margin: 0; max-width: 34rem; opacity: .8; }
+.voltar { display: inline-block; margin-top: 2rem; text-decoration: none; opacity: .75; font-size: .95rem; }
+.voltar:hover { opacity: 1; }
+.voltar + h1 { margin-top: .75rem; }
+
+/* Lista de anos */
+.anos { list-style: none; margin: 0; padding: 0; }
+.anos li { border-bottom: 1px solid var(--linha); }
+.anos a {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.5rem;
+  padding: 1.75rem 0; text-decoration: none;
+}
+.anos .ano { font: 500 clamp(2.6rem, 9vw, 4rem)/1 "Fraunces", Georgia, serif; transition: color .2s; }
+.anos a:hover .ano { color: var(--destaque); }
+.anos .lado { display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
+.anos .qtd { color: var(--suave); font-size: .95rem; }
+.pilha { display: flex; justify-content: flex-end; }
+.pilha img {
+  width: 2.6rem; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px;
+  margin-left: -.6rem; box-shadow: 0 2px 8px rgba(0,0,0,.25); transition: transform .2s;
+}
+.anos a:hover .pilha img { transform: translateY(-3px); }
+
+/* Página do ano */
+.livros { list-style: none; margin: 0; padding: 0; }
+.livro {
+  display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 2rem;
+  padding: 2.75rem 0; border-bottom: 1px solid var(--linha);
+}
+.capa {
+  width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; border-radius: 2px;
+  background: var(--linha); box-shadow: 0 1px 2px rgba(0,0,0,.15), 0 10px 24px -10px rgba(0,0,0,.45);
+}
+.livro h2 { font: 600 1.75rem/1.15 "Fraunces", Georgia, serif; margin: 0; }
+.autor { color: var(--suave); font-style: italic; margin: .3rem 0 1rem; }
+.resenha p { margin: 0 0 .9rem; }
+.resenha p:last-child { margin-bottom: 0; }
+
+.aviso { color: var(--suave); padding: 3rem 0; }
+.rodape { color: var(--suave); font-size: .85rem; padding-top: 3.5rem; padding-bottom: 3rem; }
+
+@media (max-width: 36rem) {
+  .livro { grid-template-columns: 1fr; gap: 1.25rem; }
+  .capa { width: 9rem; }
+  .pilha img { width: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

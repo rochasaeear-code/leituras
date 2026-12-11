@@ -1,0 +1,48 @@
+{
+  "titulo": "Leituras de 2026",
+  "introducao": "Conteúdo de exemplo para mostrar como a página fica. Os livros são reais, mas as resenhas são só textos provisórios.",
+  "livros": [
+    {
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "capa": "capas/dom-casmurro.svg",
+      "resenha": [
+        "Texto de exemplo. Aqui entra a sua resenha: um ou dois parágrafos sobre o que o livro despertou em você, o que ficou depois da última página.",
+        "Um segundo parágrafo é opcional. Basta colocar mais um item na lista de resenha do arquivo do ano."
+      ]
+    },
+    {
+      "titulo": "A hora da estrela",
+      "autor": "Clarice Lispector",
+      "capa": "capas/a-hora-da-estrela.svg",
+      "resenha": [
+        "Texto de exemplo. Uma resenha curta, de um parágrafo só, também fica bem. O layout se ajusta ao tamanho do texto."
+      ]
+    },
+    {
+      "titulo": "Vidas secas",
+      "autor": "Graciliano Ramos",
+      "capa": "capas/vidas-secas.svg",
+      "resenha": [
+        "Texto de exemplo. Substitua por suas impressões sobre o livro: o que gostou, o que não gostou, para quem recomendaria."
+      ]
+    },
+    {
+      "titulo": "O estrangeiro",
+      "autor": "Albert Camus",
+      "capa": "capas/o-estrangeiro.svg",
+      "resenha": [
+        "Texto de exemplo. A capa é uma imagem na pasta capas; troque pela foto da sua edição (JPG ou PNG funcionam).",
+        "As fotos ficam melhores em formato retrato, perto da proporção 2 por 3."
+      ]
+    },
+    {
+      "titulo": "Torto arado",
+      "autor": "Itamar Vieira Junior",
+      "capa": "capas/torto-arado.svg",
+      "resenha": [
+        "Texto de exemplo. Os livros aparecem na ordem em que estão no arquivo, então você pode ordenar por data de leitura ou pelos favoritos."
+      ]
+    }
+  ]
+}
