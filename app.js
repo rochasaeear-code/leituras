@@ -56,6 +56,7 @@ async function paginaDoAno(ano) {
     <h1>${esc(dados.titulo || "Leituras de " + ano)}</h1>
     ${dados.introducao ? `<p class="intro">${esc(dados.introducao)}</p>` : ""}`;
   conteudo.innerHTML = `
+    ${dados.livros.length ? "" : `<p class="aviso">A lista deste ano ainda não foi publicada.</p>`}
     <ol class="livros">
       ${dados.livros.map((livro, i) => {
         const paragrafos = [].concat(livro.resenha || []);

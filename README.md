@@ -5,7 +5,7 @@ Blog com a lista dos livros lidos em cada ano. A página inicial mostra os anos;
 ## Como publicar um novo ano (todo 31 de dezembro)
 
 1. **Envie as capas** para a pasta `capas/` (JPG, PNG ou WEBP, de preferência em formato retrato). Ex.: `capas/2027-grande-sertao.jpg`.
-2. **Crie o arquivo do ano** em `anos/`, por exemplo `anos/2027.json`, copiando `anos/2026.json` como modelo:
+2. **Crie o arquivo do ano** em `anos/`, por exemplo `anos/2027.json`, seguindo este modelo:
 
    ```json
    {
