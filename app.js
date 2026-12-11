@@ -41,7 +41,7 @@ async function paginaInicial() {
           <span class="ano">${esc(ano)}</span>
           <span class="lado">
             <span class="pilha">${livros.slice(0, 6).map(l => `<img src="${esc(l.capa)}" alt="">`).join("")}</span>
-            <span class="qtd">${livros.length ? plural(livros.length) : ""}</span>
+            <span class="qtd">${livros.length ? plural(livros.length) : esc((dados[i] && dados[i].aviso) || "")}</span>
           </span>
         </a></li>`;
       }).join("")}
@@ -56,7 +56,7 @@ async function paginaDoAno(ano) {
     <h1>${esc(dados.titulo || "Leituras de " + ano)}</h1>
     ${dados.introducao ? `<p class="intro">${esc(dados.introducao)}</p>` : ""}`;
   conteudo.innerHTML = `
-    ${dados.livros.length ? "" : `<p class="aviso">A lista deste ano ainda não foi publicada.</p>`}
+    ${dados.livros.length ? "" : `<p class="aviso">${esc(dados.aviso || "A lista deste ano ainda não foi publicada.")}</p>`}
     <ol class="livros">
       ${dados.livros.map((livro, i) => {
         const paragrafos = [].concat(livro.resenha || []);

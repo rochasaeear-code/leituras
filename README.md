@@ -29,6 +29,9 @@ Blog com a lista dos livros lidos em cada ano. A página inicial mostra os anos;
 
 Pronto: em um ou dois minutos o GitHub Pages atualiza o site. Tudo pode ser feito pelo próprio site do GitHub (botão *Add file → Upload files* para as capas e *Add file → Create new file* para o JSON).
 
+### Ano ainda sem livros
+Deixe `"livros": []` e escreva o recado em `"aviso"` (ex.: `"A lista será publicada em 31 de dezembro de 2027."`). Ele aparece na página inicial e na página do ano. Quando os livros entrarem, o aviso some sozinho.
+
 ### Cuidados com o JSON
 - Textos sempre entre aspas duplas `"..."`. Se precisar de aspas dentro do texto, use `\"`.
 - Itens de uma lista são separados por vírgula, mas **sem vírgula depois do último**.
